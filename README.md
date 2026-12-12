@@ -128,7 +128,7 @@ To run this project locally, follow these steps:
 
 3.  **Install dependencies:**
 
-    This project uses [Pipenv](https://pipenv.pypa.io/) — it reads the `Pipfile`/`Pipfile.lock`, creates an isolated virtual environment pinned to Python 3.10, and installs the exact locked package versions in one step:
+    This project uses [Pipenv](https://pipenv.pypa.io/) — it reads the `Pipfile`/`Pipfile.lock`, creates an isolated virtual environment pinned to Python 3.12, and installs the exact locked package versions in one step:
 
     ```bash
     pipenv install
